@@ -570,11 +570,6 @@ function App() {
           sortDirection={sortDirection}
           onRequestSort={handleRequestSort}
           hasMore={hasMore}
-          onLoadMore={() => {
-            setVisibleCount((prev) =>
-              Math.min(prev + 40, sortedEmployees.length)
-            );
-          }}
         />
       </Container>
     </>
