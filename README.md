@@ -1,22 +1,22 @@
-# Edstruments - Dynamic Employee Filter
+# Dynamic Employee Filter System
 
 A powerful, responsive employee data management application built with **React**, **TypeScript**, and **Vite**. It features a configurable filter builder with support for multiple field types, a sortable data table with infinite scroll, and export capabilities for JSON and CSV.
 
 ## ✨ Features
 
-- 🔍 **Dynamic Filter Builder** with support for text, numbers, dates, booleans, arrays, and single/multi-select fields
+- 🔍 **Dynamic Filter Builder**  with support for text, numbers, dates, booleans, arrays, and single/multi-select fields
 
 - 📋 **EmployeeTable Component** displaying sortable columns for name, email, department, role, salary, join date, city, projects, and performance rating
 
-- 🎯 **Advanced Filter Logic** — filters on different fields combine with AND; multiple filters on the same field combine with OR
+- 🎯 **Advanced Filter Logic**  filters on different fields combine with AND; multiple filters on the same field combine with OR
 
-- 💾 **Filter Persistence** — selected filters are saved to `localStorage` and restored on page reload
+- 💾 **Filter Persistence**  selected filters are saved to `localStorage` and restored on page reload
 
 - ⚡ **Debounced Filtering** (250ms) for smooth UX when typing or changing filter values
 
-- 📤 **Export to JSON/CSV** — download filtered and sorted results with one click
+- 📤 **Export to JSON/CSV** download filtered and sorted results with one click
 
-- ♾️ **Infinite Scroll** — loads 40 rows at a time as you scroll for better performance with large datasets
+- ♾️ **Infinite Scroll**  loads 40 rows at a time as you scroll for better performance with large datasets
 
 - 📱 **Responsive Design** powered by Material UI, optimized for mobile, tablet, and desktop
 
